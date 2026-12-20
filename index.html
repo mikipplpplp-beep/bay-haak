@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бай-Хаак | розлив безалкогольных напитков</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat&family=Jost:wght@400;500&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="bubbles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+
+  <header>
+    <a class="logo" href="#top"><img src="images/logo.png" alt="Бай-Хаак"></a>
+    <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="menu">
+      <a href="#about">О компании</a>
+      <a href="#water">Вода</a>
+      <a href="#products">Этикетки</a>
+      <a href="#calendar">Календарь</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="top">
+    <p class="script">природная чистота и таёжная свежесть</p>
+    <h1>Бай-Хаак</h1>
+    <p>Питьевая вода, безалкогольные и газированные напитки</p>
+    <a class="button" href="#products">Смотреть этикетки</a>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div><span>Бай-Хаак Аква ✦ вода высшей категории ✦ из подземного источника ✦ напитки ✦</span><span>Бай-Хаак Аква ✦
+        вода высшей категории ✦ из подземного источника ✦ напитки ✦</span></div>
+  </div>
+
+  <section class="card" id="about">
+    <h2>О компании</h2>
+    <p>ООО «Бай-Хаак» занимается розливом питьевой воды «Бай-Хаак Аква», а также производит безалкогольные и
+      газированные напитки. Ассортимент выпускаемой продукции очень большой.</p>
+  </section>
+
+  <section id="water">
+    <h2>Бай-Хаак Аква</h2>
+    <p class="text">Природная чистая питьевая вода высшей категории. Её добывают из подземного источника в экологически
+      чистом лесном массиве в подгорной части Танды-Уула, где нет жилых застроек и объектов, загрязняющих природу.</p>
+    <ul class="stats">
+      <li><b>80 м</b>глубина скважины</li>
+      <li><b>−40 °C</b>источник не замерзает даже в такой мороз</li>
+      <li><b>pH 7–8</b>слабощелочная вода</li>
+    </ul>
+    <p class="text">Вода бьёт ключом и проходит через естественные подземные фильтры. По составу она
+      сульфатно-гидрокарбонатная, натриево-магниево-кальциевая. Минерализация 0,15–0,25 г/л, мягкая, общая жёсткость
+      1–2,5 мг-экв/л.</p>
+    <p class="script">«живая» вода с чистотой ледников</p>
+  </section>
+
+  <section id="products">
+    <h2>Этикетки</h2>
+    <div class="products">
+      <figure>
+        <div class="bottle">
+          <div class="label">Этикетка 1<img src="images/label1.png" alt="Этикетка 1" onerror="this.remove()"></div>
+        </div>
+        <figcaption>Этикетка 1</figcaption>
+      </figure>
+      <figure>
+        <div class="bottle">
+          <div class="label">Этикетка 2<img src="images/label2.png" alt="Этикетка 2" onerror="this.remove()"></div>
+        </div>
+        <figcaption>Этикетка 2</figcaption>
+      </figure>
+      <figure>
+        <div class="bottle">
+          <div class="label">Этикетка 3<img src="images/label3.png" alt="Этикетка 3" onerror="this.remove()"></div>
+        </div>
+        <figcaption>Этикетка 3</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Фирменные цвета</h2>
+    <ul class="colors">
+      <li style="background:#FF5900">#FF5900</li>
+      <li style="background:#004B9C;color:#fff">#004B9C</li>
+      <li style="background:#DCECFF">#DCECFF</li>
+    </ul>
+  </section>
+
+  <section class="card" id="calendar">
+    <h2>Календарь</h2>
+    <img src="images/calendar.png" alt="Фирменный календарь Бай-Хаак">
+  </section>
+
+  <footer id="contacts">
+    <p class="script">напишите нам</p>
+    <h2>Контакты</h2>
+    <address>
+      <p><a href="tel:+79833659595">+7 (983) 365-95-95</a><br>+7 (394) 2-22-29</p>
+      <p><a href="mailto:angyyr@mail.ru">angyyr@mail.ru</a></p>
+      <p>ООО «Бай-Хаак», г. Кызыл, Загородный пер., 19/2<br>База «Обувь», склад № 13</p>
+      <p><a href="https://bayaqua.ru">bayaqua.ru</a></p>
+    </address>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
